@@ -10,11 +10,11 @@ export default function PodcastSection() {
         {/* Left Column */}
         <div>
           <ScrollReveal>
-            <p className="font-script text-3xl md:text-4xl mb-4">Educação</p>
+            <p className="font-script text-3xl md:text-4xl mb-4">Education</p>
           </ScrollReveal>
           <ScrollReveal delay={0.1}>
             <h2 className="text-4xl md:text-6xl lg:text-[7rem] font-oswald tracking-tighter leading-[1.1] mb-10 uppercase">
-              FORMAÇÃO <br /> ACADÊMICA
+              AWARDS & <br /> EDUCATION
             </h2>
           </ScrollReveal>
           <ScrollReveal delay={0.2}>
@@ -25,10 +25,10 @@ export default function PodcastSection() {
                 </span>
                 <div>
                   <p className="text-[10px] md:text-xs opacity-60 uppercase">
-                    Pós-graduação
+                    Master's Degree
                   </p>
                   <p className="text-sm md:text-base">
-                    Gestão Estratégica de Pessoas, Universidade Metodista
+                    MSc Digital Marketing, Trinity College Dublin
                   </p>
                 </div>
               </div>
@@ -38,23 +38,23 @@ export default function PodcastSection() {
                 </span>
                 <div>
                   <p className="text-[10px] md:text-xs opacity-60 uppercase">
-                    Graduação
+                    Award · 2025
                   </p>
                   <p className="text-sm md:text-base">
-                    Psicologia, Universidade Metodista
+                    Bulgaria's Top 100 Marketing Talents (Career Show)
                   </p>
                 </div>
               </div>
               <div className="bg-primary-container/20 px-6 py-3 md:px-8 md:py-4 rounded-xl flex items-center gap-4 font-bold border border-white/10">
                 <span className="material-symbols-outlined text-secondary">
-                  business
+                  emoji_events
                 </span>
                 <div>
                   <p className="text-[10px] md:text-xs opacity-60 uppercase">
-                    Formação
+                    Award · 2024
                   </p>
                   <p className="text-sm md:text-base">
-                    Psicanálise
+                    DigitalStars '24 Winner — Marketing Strategies & Creative
                   </p>
                 </div>
               </div>
@@ -84,7 +84,7 @@ export default function PodcastSection() {
             <div className="relative w-full max-w-[300px] md:max-w-[340px] mx-auto z-10">
               <div className="rounded-[2.5rem] md:rounded-[3rem] border-[8px] md:border-[12px] border-primary shadow-2xl overflow-hidden bg-primary aspect-[9/16] relative">
                 <img
-                  alt="Valeska Frizon - Formação Acadêmica"
+                  alt="Denislava Shishkova - Awards & Education"
                   className="w-full h-full object-cover"
                   src="https://correctdigital.com/wp-content/uploads/2024/01/service-marketing-9.jpg"
                 />

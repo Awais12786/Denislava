@@ -7,7 +7,7 @@ export default function Services() {
         <ScrollReveal direction="left" distance={40}>
           <div className="relative">
             <img
-              alt="Valeska Frizon - Serviços de Psicologia Clínica   "
+              alt="Denislava Shishkova - Marketing Services"
               className="w-full h-auto object-cover rounded-2xl shadow-xl"
               src="https://img.freepik.com/premium-photo/marketing-digital-technology-business-concept-uds_31965-305041.jpg?semt=ais_hybrid&w=740&q=80"
             />
@@ -16,7 +16,7 @@ export default function Services() {
         <div>
           <ScrollReveal>
             <h2 className="text-5xl md:text-8xl font-oswald text-primary mb-12 md:mb-16 tracking-tighter uppercase text-center lg:text-left">
-              SERVIÇOS
+              SERVICES
             </h2>
           </ScrollReveal>
           <div className="space-y-0">
@@ -27,10 +27,10 @@ export default function Services() {
               >
                 <div className="pr-4 md:pr-8">
                   <h4 className="text-2xl md:text-3xl font-oswald text-primary group-hover:text-secondary transition-colors uppercase leading-tight">
-                    Psicoterapia Online
+                    Digital Strategy & AI Marketing
                   </h4>
                   <p className="text-on-surface-variant mt-2 text-sm md:text-base">
-                    Sessões online para todo o Brasil, com foco no tratamento de ansiedade, estresse e regulação emocional.
+                    Optimizing brand visibility through AEO, GEO, and AI-powered search strategies that future-proof your digital presence.
                   </p>
                 </div>
                 <span className="material-symbols-outlined text-secondary text-3xl md:text-4xl rotate-45 transition-transform duration-300 group-hover:translate-x-1 group-hover:translate-y-1 shrink-0">
@@ -45,10 +45,10 @@ export default function Services() {
               >
                 <div className="pr-4 md:pr-8">
                   <h4 className="text-2xl md:text-3xl font-oswald text-primary group-hover:text-secondary transition-colors uppercase leading-tight">
-                    Líderes e Executivos
+                    Content Creation & Copywriting
                   </h4>
                   <p className="text-on-surface-variant mt-2 text-sm md:text-base">
-                    Apoio para lidar com a solidão da liderança, prevenção de burnout e orientação em transições de carreira.
+                    Crafting newsletters, articles, and creative assets that position your brand as an industry thought leader.
                   </p>
                 </div>
                 <span className="material-symbols-outlined text-secondary text-3xl md:text-4xl rotate-45 transition-transform duration-300 group-hover:translate-x-1 group-hover:translate-y-1 shrink-0">
@@ -63,10 +63,10 @@ export default function Services() {
               >
                 <div className="pr-4 md:pr-8">
                   <h4 className="text-2xl md:text-3xl font-oswald text-primary group-hover:text-secondary transition-colors uppercase leading-tight">
-                    Psicanálise
+                    Social Media & B2B Marketing
                   </h4>
                   <p className="text-on-surface-variant mt-2 text-sm md:text-base">
-                    Trabalho psicológico profundo para alinhar a identidade pessoal muito além dos papéis profissionais.
+                    Driving B2B engagement across LinkedIn, Reddit, and Quora with data-backed social media campaigns.
                   </p>
                 </div>
                 <span className="material-symbols-outlined text-secondary text-3xl md:text-4xl rotate-45 transition-transform duration-300 group-hover:translate-x-1 group-hover:translate-y-1 shrink-0">

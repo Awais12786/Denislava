@@ -16,7 +16,7 @@ import Footer from './components/Footer'
 function App() {
   return (
     <SmoothScroll>
-      <div className="overflow-x-hidden">
+      <div className="min-h-screen overflow-x-hidden">
         <Navbar />
         <main>
           <Hero />

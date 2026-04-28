@@ -2,16 +2,16 @@ import { motion } from "framer-motion";
 import ScrollReveal from "./ScrollReveal";
 
 const marqueeItems = [
-  "Burnout",
-  "Transição de Carreira",
-  "Ansiedade",
-  "Liderança",
-  "Autoconhecimento",
-  "Burnout",
-  "Transição de Carreira",
-  "Ansiedade",
-  "Liderança",
-  "Autoconhecimento",
+  "AI Marketing",
+  "Content Strategy",
+  "B2B Growth",
+  "Event Marketing",
+  "Digital Strategy",
+  "AI Marketing",
+  "Content Strategy",
+  "B2B Growth",
+  "Event Marketing",
+  "Digital Strategy",
 ];
 
 export default function StuckSection() {
@@ -41,7 +41,7 @@ export default function StuckSection() {
         <div>
           <ScrollReveal>
             <h3 className="text-4xl md:text-6xl font-oswald leading-[1.1] mb-8 uppercase">
-              PSICOLOGIA CLÍNICA, PSICANÁLISE & DESENVOLVIMENTO DE LÍDERES
+              DIGITAL STRATEGY, CONTENT CREATION & AI-DRIVEN MARKETING
             </h3>
           </ScrollReveal>
           <ScrollReveal delay={0.15}>
@@ -49,19 +49,19 @@ export default function StuckSection() {
               <li className="flex items-start gap-4">
                 <span className="text-secondary-container text-2xl">◆</span>
                 <p className="text-lg md:text-xl opacity-80 leading-relaxed">
-                  Oferecendo um espaço seguro e acolhedor para lidar com a pressão, ansiedade e demandas da vida corporativa.
+                  Building data-driven campaigns that turn complex insights into clear, measurable business growth.
                 </p>
               </li>
               <li className="flex items-start gap-4">
                 <span className="text-secondary-container text-2xl">◆</span>
                 <p className="text-lg md:text-xl opacity-80 leading-relaxed">
-                  Apoiando líderes na gestão emocional e no desenvolvimento de relações de trabalho mais saudáveis.
+                  Crafting compelling content and newsletters that spark conversations and position brands as thought leaders.
                 </p>
               </li>
               <li className="flex items-start gap-4">
                 <span className="text-secondary-container text-2xl">◆</span>
                 <p className="text-lg md:text-xl opacity-80 leading-relaxed">
-                  Acompanhando processos de transição de carreira e a construção de uma identidade profissional alinhada aos seus valores.
+                  Leveraging AI search trends (AEO, GEO) and B2B social strategies across Reddit, Quora, and LinkedIn.
                 </p>
               </li>
             </ul>
@@ -71,14 +71,14 @@ export default function StuckSection() {
               href="#experience"
               className="inline-block bg-secondary text-white px-8 md:px-10 py-3 md:py-4 rounded-full text-base md:text-lg font-bold hover:scale-105 transition-transform uppercase"
             >
-              Ver Experiência
+              View Experience
             </a>
           </ScrollReveal>
         </div>
         <ScrollReveal direction="right" distance={40}>
           <div className="relative flex justify-center mt-10 md:mt-0">
             <img
-              alt="Valeska Frizon - Psicologia Clínica"
+              alt="Denislava Shishkova - Digital Marketing"
               className="w-full max-w-md aspect-square object-cover rounded-xl shadow-2xl"
               src="https://img.freepik.com/premium-photo/portrait-smiling-beautiful-business-asian-woman-with-suit-working-office-desk-using-computer_1645-273.jpg"
             />

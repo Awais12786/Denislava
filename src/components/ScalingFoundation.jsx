@@ -29,9 +29,9 @@ export default function ScalingFoundation() {
         <ScrollReveal direction="left" distance={40}>
           <div className="relative">
             <img
-              alt="Valeska Frizon - Psicóloga Clínica "
+              alt="Denislava Shishkova - Digital Strategist"
               className="w-full aspect-[4/5] object-cover rounded-lg editorial-shadow"
-              src="https://media.licdn.com/dms/image/v2/D4D22AQFA3qho7eP6qg/feedshare-shrink_480/B4DZb1VEN_GkAY-/0/1747872666219?e=1778716800&v=beta&t=QiBgREoT3y_9VyyLhjW-vNvJKDZJsL2Tp6ONCfHxUOU"
+              src="https://media.licdn.com/dms/image/v2/D4D22AQF4Un1RH8LN1Q/feedshare-shrink_800/B4DZmqpeaLJAAk-/0/1759504623549?e=1778716800&v=beta&t=EHGaNFBlGAjqLZA3fCU-ShsLCmFzvWx75YS_6TNcHW0"
             />
           </div>
         </ScrollReveal>
@@ -39,12 +39,12 @@ export default function ScalingFoundation() {
           <ScrollReveal delay={0.15}>
             {/* === Heading Updated to be shorter and punchier === */}
             <h3 className="text-3xl md:text-5xl font-oswald text-primary leading-tight mb-8 relative z-10">
-              Compreendendo o peso do mundo corporativo na   
+              Transforming complex data into clear
               <span
                 ref={sectionRef}
                 className="relative inline-block z-0 ml-2 mr-2"
               >
-                saúde mental 
+                business value
                 <svg
                   className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[110%] md:w-[115%] h-[140%] md:h-[150%] text-secondary pointer-events-none -z-10"
                   viewBox="0 0 100 50"
@@ -68,7 +68,7 @@ export default function ScalingFoundation() {
                   />
                 </svg>
               </span>
-              de líderes e executivos.
+              through creative marketing.
             </h3>
           </ScrollReveal>
           <ScrollReveal delay={0.3}>
@@ -76,19 +76,19 @@ export default function ScalingFoundation() {
               {/* === Languages Updated based on profile === */}
               <div className="flex items-center gap-4 text-primary font-bold text-lg md:text-xl uppercase tracking-widest font-oswald">
                 <span className="material-symbols-outlined text-secondary">
-                  psychology
+                  trending_up
                 </span>
-                13 anos de experiência em RH (People & Culture)
+                MSc Digital Marketing · Trinity College Dublin
               </div>
               <div className="flex flex-col sm:flex-row items-start sm:items-center gap-6 mt-4">
                 <button className="bg-secondary text-white px-8 md:px-10 py-3 md:py-4 rounded-full text-base md:text-lg font-bold hover:scale-105 transition-transform flex items-center gap-2">
-                  Ver Serviços
+                  View Services
                   <span className="material-symbols-outlined">
                     arrow_outward
                   </span>
                 </button>
                 <div className="flex flex-row items-center gap-2 text-secondary-container font-script text-xl md:text-2xl">
-                  <span>São Paulo, Brasil</span>
+                  <span>Dublin, Ireland</span>
                   <span className="material-symbols-outlined">location_on</span>
                 </div>
               </div>

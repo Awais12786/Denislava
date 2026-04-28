@@ -9,7 +9,9 @@ export default function SmoothScroll({ children }) {
       orientation: 'vertical',
       gestureOrientation: 'vertical',
       smoothWheel: true,
+      wheelMultiplier: 1,
       touchMultiplier: 2,
+      lerp: 0.1,
     });
 
     function raf(time) {
@@ -17,9 +19,10 @@ export default function SmoothScroll({ children }) {
       requestAnimationFrame(raf);
     }
 
-    requestAnimationFrame(raf);
+    const rafId = requestAnimationFrame(raf);
 
     return () => {
+      cancelAnimationFrame(rafId);
       lenis.destroy();
     };
   }, []);

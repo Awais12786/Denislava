@@ -2,14 +2,14 @@ import { motion } from "framer-motion";
 import ScrollReveal from "./ScrollReveal";
 
 const marqueeItems = [
-  "EXPERIÊNCIA PROFISSIONAL",
-  "EXPERIÊNCIA PROFISSIONAL",
-  "EXPERIÊNCIA PROFISSIONAL",
-  "EXPERIÊNCIA PROFISSIONAL",
-  "EXPERIÊNCIA PROFISSIONAL",
-  "EXPERIÊNCIA PROFISSIONAL",
-  "EXPERIÊNCIA PROFISSIONAL",
-  "EXPERIÊNCIA PROFISSIONAL",
+  "PROFESSIONAL EXPERIENCE",
+  "PROFESSIONAL EXPERIENCE",
+  "PROFESSIONAL EXPERIENCE",
+  "PROFESSIONAL EXPERIENCE",
+  "PROFESSIONAL EXPERIENCE",
+  "PROFESSIONAL EXPERIENCE",
+  "PROFESSIONAL EXPERIENCE",
+  "PROFESSIONAL EXPERIENCE",
 ];
 
 export default function FrameworkSection() {
@@ -37,13 +37,13 @@ export default function FrameworkSection() {
 
       <div className="max-w-screen-2xl mx-auto px-4 md:px-8">
         <div className="flex flex-col gap-16 md:gap-24 lg:gap-32 relative">
-          {/* Card 1 - Smart Fit */}
+          {/* Card 1 - B EYE Current */}
           <ScrollReveal>
             <div className="flex flex-col lg:flex-row items-center justify-between gap-8 md:gap-12 relative z-10">
               <div className="w-full lg:w-5/12 group cursor-pointer relative">
                 <div className="relative overflow-hidden rounded-2xl aspect-[4/5] shadow-2xl">
                   <img
-                    alt="Smart Fit"
+                    alt="B EYE"
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
                     src="https://www.webanchor.net/assets/images/seo-banner1.png"
                   />
@@ -56,28 +56,28 @@ export default function FrameworkSection() {
               </div>
               <div className="w-full lg:w-5/12 flex flex-col justify-center">
                 <span className="text-accent-pink font-bold uppercase tracking-widest mb-4 block text-sm md:text-base">
-                  Presente
+                  Mar 2026 — Present
                 </span>
                 <h3 className="text-4xl md:text-5xl lg:text-6xl font-oswald text-primary mb-6 leading-tight uppercase">
-                  AUTÔNOMO  
+                  B EYE
                 </h3>
                 <p className="text-primary font-bold mb-2 uppercase tracking-wide text-sm md:text-base">
-                  Psicóloga Clínica
+                  Strategic Account Marketing Manager
                 </p>
                 <p className="text-on-surface-variant text-base md:text-lg leading-relaxed">
-                  Atendimento clínico a executivos e líderes, com foco no cuidado da saúde mental, prevenção de burnout e acompanhamento em transições de carreira e vida.
+                  Leading strategic account marketing initiatives, aligning data analytics solutions with client business goals to drive revenue and brand awareness.
                 </p>
               </div>
             </div>
           </ScrollReveal>
 
-          {/* Card 2 - Jazz Side */}
+          {/* Card 2 - B EYE Previous */}
           <ScrollReveal>
             <div className="flex flex-col lg:flex-row-reverse items-center justify-between gap-8 md:gap-12 relative z-10">
               <div className="w-full lg:w-5/12 group cursor-pointer relative">
                 <div className="relative overflow-hidden rounded-2xl aspect-[4/5] shadow-2xl">
                   <img
-                    alt="Jazz Side"
+                    alt="B EYE Content"
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
                     src="https://img.freepik.com/premium-photo/business-woman-with-tablet-smile-research-ideas-inspiration-project-digital-marketing-agency-creative-female-designer-professional-mindset-web-design-with-tech-mockup-space_590464-173993.jpg?semt=ais_hybrid&w=740&q=80"
                   />
@@ -90,28 +90,28 @@ export default function FrameworkSection() {
               </div>
               <div className="w-full lg:w-5/12 flex flex-col justify-center text-left lg:text-right">
                 <span className="text-accent-pink font-bold uppercase tracking-widest mb-4 block text-sm md:text-base">
-                  4+ Anos
+                  Feb 2025 — Mar 2026
                 </span>
                 <h3 className="text-4xl md:text-5xl lg:text-6xl font-oswald text-primary mb-6 leading-tight uppercase">
-                  SPARK 
+                  B EYE
                 </h3>
                 <p className="text-primary font-bold mb-2 uppercase tracking-wide text-sm md:text-base">
-                  People and Culture Manager
+                  Digital Content Creator
                 </p>
                 <p className="text-on-surface-variant text-base md:text-lg leading-relaxed">
-                  Liderança estratégica da área de Gestão de Pessoas, focada em cultura organizacional, atração de talentos e desenvolvimento de líderes de alta performance.
+                  Created compelling digital content, managed social channels, and produced newsletters that boosted engagement and thought leadership positioning.
                 </p>
               </div>
             </div>
           </ScrollReveal>
 
-          {/* Card 3 - Thoughtworks */}
+          {/* Card 3 - Upwork */}
           <ScrollReveal>
             <div className="flex flex-col lg:flex-row items-center justify-between gap-8 md:gap-12 relative z-10">
               <div className="w-full lg:w-5/12 group cursor-pointer relative">
                 <div className="relative overflow-hidden rounded-2xl aspect-[4/5] shadow-2xl">
                   <img
-                    alt="Thoughtworks"
+                    alt="Upwork Freelance"
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
                     src="https://img.freepik.com/free-photo/portrait-female-business-executive-holding-digital-tablet_1170-1123.jpg?semt=ais_hybrid&w=740&q=80"
                   />
@@ -124,28 +124,28 @@ export default function FrameworkSection() {
               </div>
               <div className="w-full lg:w-5/12 flex flex-col justify-center">
                 <span className="text-accent-pink font-bold uppercase tracking-widest mb-4 block text-sm md:text-base">
-                  Experiência Anterior
+                  8+ Years
                 </span>
                 <h3 className="text-4xl md:text-5xl lg:text-6xl font-oswald text-primary mb-6 leading-tight uppercase">
-                  SPC BRASIL
+                  UPWORK
                 </h3>
                 <p className="text-primary font-bold mb-2 uppercase tracking-wide text-sm md:text-base">
-                  HR Business Partner
+                  Freelance Digital Marketer & Voiceover Artist
                 </p>
                 <p className="text-on-surface-variant text-base md:text-lg leading-relaxed">
-                  Atuação como parceira estratégica de negócios, conectando as demandas de capital humano aos objetivos organizacionais e resultados da empresa.
+                  Delivered digital marketing campaigns, copywriting, and professional voiceover services for international clients across diverse industries.
                 </p>
               </div>
             </div>
           </ScrollReveal>
 
-          {/* Card 4 - Neoway */}
+          {/* Card 4 - Silk'n */}
           <ScrollReveal>
             <div className="flex flex-col lg:flex-row-reverse items-center justify-between gap-8 md:gap-12 relative z-10">
               <div className="w-full lg:w-5/12 group cursor-pointer relative">
                 <div className="relative overflow-hidden rounded-2xl aspect-[4/5] shadow-2xl">
                   <img
-                    alt="Neoway"
+                    alt="Silk'n"
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
                     src="https://www.shutterstock.com/image-photo/creative-professional-office-portrait-smiling-600nw-2663999679.jpg"
                   />
@@ -158,28 +158,28 @@ export default function FrameworkSection() {
               </div>
               <div className="w-full lg:w-5/12 flex flex-col justify-center text-left lg:text-right">
                 <span className="text-accent-pink font-bold uppercase tracking-widest mb-4 block text-sm md:text-base">
-                  Experiência Anterior
+                  Previous Role
                 </span>
                 <h3 className="text-4xl md:text-5xl lg:text-6xl font-oswald text-primary mb-6 leading-tight uppercase">
-                  RIACHUELO
+                  SILK'N
                 </h3>
                 <p className="text-primary font-bold mb-2 uppercase tracking-wide text-sm md:text-base">
-                  HR Business Partner
+                  Marketing Intern
                 </p>
                 <p className="text-on-surface-variant text-base md:text-lg leading-relaxed">
-                  Apoio estratégico às lideranças de negócio, garantindo alinhamento cultural e impulsionando a eficiência e engajamento das equipes de varejo.
+                  Supported digital marketing operations at Silk'n Beautiful Technology in the Netherlands, gaining hands-on experience in campaign execution and brand management.
                 </p>
               </div>
             </div>
           </ScrollReveal>
 
-          {/* Card 5 - Iguatemi S.A. */}
+          {/* Card 5 - Trinity College Dublin */}
           <ScrollReveal>
             <div className="flex flex-col lg:flex-row items-center justify-between gap-8 md:gap-12 relative z-10">
               <div className="w-full lg:w-5/12 group cursor-pointer relative">
                 <div className="relative overflow-hidden rounded-2xl aspect-[4/5] shadow-2xl">
                   <img
-                    alt="Iguatemi S.A."
+                    alt="Trinity College Dublin"
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
                     src="https://bitonlinelearn.com/images/course/1614663297Digital%20Marketing%20Professional%20Certification%20Training%20Course.jpg"
                   />
@@ -192,16 +192,16 @@ export default function FrameworkSection() {
               </div>
               <div className="w-full lg:w-5/12 flex flex-col justify-center">
                 <span className="text-accent-pink font-bold uppercase tracking-widest mb-4 block text-sm md:text-base">
-                  Formação Acadêmica
+                  Education
                 </span>
                 <h3 className="text-4xl md:text-5xl lg:text-6xl font-oswald text-primary mb-6 leading-tight uppercase">
-                  UNIV. METODISTA   
+                  TRINITY COLLEGE
                 </h3>
                 <p className="text-primary font-bold mb-2 uppercase tracking-wide text-sm md:text-base">
-                  Psicologia & Pós-graduação   
+                  MSc Digital Marketing
                 </p>
                 <p className="text-on-surface-variant text-base md:text-lg leading-relaxed">
-                  Graduação em Psicologia e Pós-graduação em Gestão Estratégica de Pessoas, unindo conhecimento clínico à compreensão das dinâmicas corporativas.
+                  Master's in Digital Marketing from Trinity College Dublin, combining strategic thinking with cutting-edge digital and AI marketing methodologies.
                 </p>
               </div>
             </div>

@@ -24,17 +24,17 @@ export default function ContactSection() {
         <div>
           <ScrollReveal>
             <p className="font-script text-2xl md:text-3xl text-secondary-container mb-4">
-              Vamos Conversar
+              Let's Connect
             </p>
           </ScrollReveal>
           <ScrollReveal delay={0.1}>
             <h2 className="text-4xl md:text-6xl lg:text-7xl font-oswald text-primary leading-[1.1] uppercase mb-8">
-              PRONTO PARA <br /> COMEÇAR?
+              READY TO <br /> COLLABORATE?
             </h2>
           </ScrollReveal>
           <ScrollReveal delay={0.2}>
             <p className="text-lg md:text-xl text-primary/80 font-body mb-10 max-w-md leading-relaxed">
-              Entre em contato para agendar uma sessão e iniciar seu processo de desenvolvimento pessoal e profissional.
+              Get in touch to discuss how we can elevate your brand's digital presence with data-driven strategy and creative marketing.
             </p>
           </ScrollReveal>
           <ScrollReveal delay={0.3}>
@@ -43,13 +43,13 @@ export default function ContactSection() {
                 <span className="material-symbols-outlined text-secondary text-2xl md:text-3xl">
                   mail
                 </span>
-                valeska.c.frizon@gmail.com
+                denislava2000@gmail.com
               </div>
               <div className="flex items-center gap-4 text-primary font-bold text-sm md:text-base">
                 <span className="material-symbols-outlined text-secondary text-2xl md:text-3xl">
                   phone
                 </span>
-                WhatsApp: +55 (11) 99239-8205
+                +359 879 400 506
               </div>
             </div>
           </ScrollReveal>
@@ -66,36 +66,36 @@ export default function ContactSection() {
                   </span>
                 </div>
                 <h3 className="text-2xl md:text-3xl font-oswald text-primary mb-3 uppercase">
-                  Mensagem Enviada!
+                  Message Sent!
                 </h3>
                 <p className="text-primary/80 font-body text-base md:text-lg leading-relaxed max-w-sm mx-auto">
-                  Obrigada pelo contato. Recebi sua mensagem e
-                  responderei o mais breve possível.
+                  Thank you for reaching out. I've received your message and
+                  will respond as soon as possible.
                 </p>
                 <button
                   onClick={() => setIsSuccess(false)}
                   className="mt-8 text-xs font-oswald font-bold uppercase tracking-widest text-secondary hover:text-primary transition-all border-b border-secondary hover:border-primary pb-1"
                 >
-                  Enviar nova mensagem
+                  Send another message
                 </button>
               </div>
             ) : (
               <form className="flex flex-col gap-8" onSubmit={handleSubmit}>
                 <input
                   type="text"
-                  placeholder="SEU NOME"
+                  placeholder="YOUR NAME"
                   required
                   className="w-full bg-transparent border-0 border-b-2 border-primary/20 focus:border-b-secondary focus:ring-0 outline-none shadow-none py-3 text-primary font-body text-lg font-semibold placeholder:font-oswald placeholder:uppercase placeholder:tracking-widest placeholder:font-normal placeholder:text-primary/40 transition-colors px-0"
                 />
                 <input
                   type="email"
-                  placeholder="SEU E-MAIL"
+                  placeholder="YOUR EMAIL"
                   required
                   className="w-full bg-transparent border-0 border-b-2 border-primary/20 focus:border-b-secondary focus:ring-0 outline-none shadow-none py-3 text-primary font-body text-lg font-semibold placeholder:font-oswald placeholder:uppercase placeholder:tracking-widest placeholder:font-normal placeholder:text-primary/40 transition-colors px-0"
                 />
                 <textarea
                   rows={4}
-                  placeholder="SUA MENSAGEM"
+                  placeholder="YOUR MESSAGE"
                   required
                   className="w-full bg-transparent border-0 border-b-2 border-primary/20 focus:border-b-secondary focus:ring-0 outline-none shadow-none py-3 text-primary font-body text-lg font-semibold placeholder:font-oswald placeholder:uppercase placeholder:tracking-widest placeholder:font-normal placeholder:text-primary/40 transition-colors resize-none px-0"
                 />
@@ -109,10 +109,10 @@ export default function ContactSection() {
                       <span className="material-symbols-outlined animate-spin mr-2">
                         progress_activity
                       </span>
-                      Enviando...
+                      Sending...
                     </>
                   ) : (
-                    "Enviar Mensagem"
+                    "Send Message"
                   )}
                 </button>
               </form>
